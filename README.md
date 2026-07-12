@@ -21,8 +21,9 @@ Le projet adopte une approche itérative rigoureuse, allant de la collecte et de
 │   ├── raw/           # Articles bruts au format .txt (NOMJOURNAL_AAAA-MM-JJ_ID.txt)
 │   └── processed/     # Base de données finale consolidée et nettoyée (.csv)
 ├── notebooks/
-│   ├── 1_data_processing.ipynb    # Extraction dynamique des métadonnées et parsing
-│   ├── 2_text_cleaning.ipynb       # Tokenisation, lemmatisation et suppression du bruit
+|__ outputs/           # contient les figures/resulats de l'analyse         
+│   ├── 1_data_extraction.ipynb    # Extraction dynamique des métadonnées et parsing
+│   ├── 2_preprocessing.ipynb       # Tokenisation, lemmatisation et suppression du bruit
 │   ├── 3_sentiment_analysis.ipynb  # Calcul du score sémantique via lexique personnalisé
 │   └── 4_visualization.ipynb       # Génération des rendus analytiques avancés
 └── README.md

@@ -1,0 +1,29 @@
+Le Figaro
+
+Gary Assouline
+
+2012-11-09
+
+
+    Une carte localise les tweets racistes sur Obama    
+
+
+    Un blog britannique a créé une carte interactive sur laquelle sont géolocalisés des messages haineux visant le président des États-Unis publiés sur Twitter. Au cours de la dernière semaine de la campagne présidentielle, les tweets les plus nombreux venaient du sud du pays et d'États républicains.
+
+Réélu président des États-Unis, Barack Obama a ses détracteurs. Si certains d'entre eux le critiquent pour son programme, d'autres l'attaquent sur sa couleur de peau. Ce phénomène, constaté sur Twitter, a inspiré un blog britannique, FloatinSheep, spécialisé dans la cartographie en ligne.
+
+Alertés par la publication d'un post du site américain Jezebel («Twitter racists react to “that nigger getting reelected”»), vu près de six millions de fois en deux jours, à propos du nombre important de messages racistes à l'égard du président américain, FloatingSheep a eu l'idée de mettre en place une carte interactive des États-Unis qui localise les messages racistes tweetés entre le 1er et le 7 novembre, au cours de la dernière semaine de la campagne présidentielle. En utilisant son propre outil de géolocalisation, Dolly, développé en 2011, ces Britanniques ont pu mesurer le nombre de messages à caractère raciste, au prorata du nombre total de tweets dans chaque État.
+
+«Nous avons sélectionné 395 des pires tweets haineux envers Obama que nous avons ensuite comparés avec le nombre total de tweets géolocalisés dans chaque État, sur la même période», explique un post de FloatingSheep, repéré par un blog du Monde.fr.
+
+Sur la carte, les points rouges symbolisent la localisation d'un ou plusieurs messages. Le code couleur représente le ratio de tweets de ce type, par rapport au nombre total de messages. Le jaune indique ainsi les États qui ont un faible taux, les couleurs vertes - du plus clair au plus foncé - dévoilent ceux qui ont un pourcentage positif. Les États grisés sont ceux dans lesquels aucun «hate tweet» n'a été repéré.
+
+View map on GeoCommons
+
+FloatingSheep révèle que les États du sud des États-Unis ont été les plus prolifiques en termes de messages haineux. Ainsi, le Mississippi et l'Alabama ont les taux les plus hauts. Suivent les autres États du sud-est américain comme la Géorgie, la Louisiane et le Tennessee. Pour une majorité d'entre eux, les utilisateurs sont localisés dans des régions où Mitt Romney a récolté le plus de voix électorales. Au Texas, en Louisiane et en Caroline du Sud, bastions du camp républicain, les concentrations de tweets racistes sont les plus fortes.
+
+S'il y a fracture entre le Sud et le Nord, la partie septentrionale du pays n'échappe pas à ce constat. Le Dakota du Nord, l'Utah et le Missouri ont un score élevé. New York a le deuxième ratio le plus faible.
+
+Le blog tempère toutefois: le fort taux détecté dans plusieurs États peut être dû à la faible utilisation de Twitter dans certaines régions. Publiant des messages racistes par dizaines, certains utilisateurs ont pu faire grimper le taux à eux seuls, comme dans le Dakota du Nord, la Virginie-Occidentale, l'Oregon et le Minnesota.
+
+«Ces résultats appuient l'idée qu'il y a une concentration de tweets haineux dans le Sud américain, qui a un taux beaucoup plus élevé que la moyenne nationale», ajoute FloatingSheep. Le blog Big Browser du Monde évoque, lui, «des réminiscences de la guerre de Sécession».

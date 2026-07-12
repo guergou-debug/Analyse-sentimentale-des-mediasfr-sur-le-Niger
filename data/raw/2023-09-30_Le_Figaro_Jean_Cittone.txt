@@ -1,0 +1,55 @@
+Le Figaro
+
+Jean Cittone
+
+2023-09-30
+
+
+    Reportage dans l'antre de la plus grande centrale géothermique de Bordeaux    
+
+
+    EN IMAGES - Sur la rive droite de Bordeaux, la métropole a mis en place pour la première fois un doublet géothermique, permettant de récupérer de l’eau chaude afin de chauffer plusieurs communes, puis de la réinjecter dans la même nappe phréatique.
+
+Le Figaro Bordeaux
+
+Lors de son interview télévisée du 24 septembre, Emmanuel Macron a voulu prêcher par l’exemple : le palais de l’Élysée, connu pour être une véritable passoire énergétique, va désormais être en grande partie chauffé par l’énergie géothermique, ce qui devrait réduire son empreinte écologique de 80%. Cette technologie, qui consiste à utiliser la chaleur présente sous terre pour chauffer ou refroidir des bâtiments, s’impose de plus en plus comme un des moyens pour rattraper le retard de la France vis-à-vis de ses ambitions climatiques. Dans la métropole bordelaise, elle se développe à vitesse grand V.
+
+De l’extérieur, la centrale géothermique de Bordeaux, située dans le quartier de la Bastide, ne paye pas de mine. Sur la rive droite de la Garonne en pleine mutation, deux puits ont pourtant été forés à 900 mètres de profondeur, afin de prélever de l’eau chaude dans une nappe phréatique du Crétacé. Longs de 40 kilomètres, allant de la commune de Lormont à Floirac en passant par Bordeaux et Cenon, des tuyaux viennent alimenter les bâtiments en énergie via le réseau de chaleur urbain (RCU). De la mairie de Floirac à la piscine Galin, en passant par les écoles et les immeubles récents, environ 400 stations vont être raccordées au RCU et seront alimentées en grande partie par cette installation, baptisée «Plaine de Garonne Énergies» (PGE).
+
+L'énergie géothermique à Bordeaux
+
+Deux scénarios d’abord envisagés
+
+Cette centrale produit de l'énergie géothermique depuis janvier 2022. Elle a fait l'objet d'un contrat de délégation de service public entre la métropole et Engie Solutions, pour 30 ans. Deux scénarios avaient été envisagés : le premier consistait à forer à 1700 mètres, dans la nappe jurassique, pour récupérer de l'eau à 70°C, et le second à se rabattre sur un forage à 900 mètres, dans la nappe du Crétacé. Cette solution de repli a été mise en œuvre, car le débit à 1700 mètres était trop faible pour alimenter suffisamment la centrale. L'eau récupérée à 900 mètres n'étant qu'à environ 45°C, le mix énergétique retenu est celui-ci : 55% de l'énergie produite provient de la géothermie, 25% de la biomasse et 20% du gaz naturel.
+
+Cette solution de repli a donc impliqué la création d’une centrale biomasse, qui est en train d'être terminée sur le site de PGE. En hiver, elle produira de l'électricité grâce à la chaleur dégagée par la combustion de bois, lequel sera prélevé à moins de 100 kilomètres de Bordeaux. «On ne coupera pas des arbres pour alimenter la centrale», précise cependant Christian Guillaume, directeur stratégie et actions énergétiques à Bordeaux Métropole. «Il s'agit de résidus d'autres activités industrielles liées au bois, comme des branchages perdus et des restes après découpes, transformés en copeaux.»
+
+Un chantier unique dans la métropole
+
+Cette centrale récente est unique dans la métropole bordelaise car il s'agit d'un doublet géothermique : l'eau à 45°C prélevée dans la nappe phréatique est rejetée environ un kilomètre plus loin, à 15°C, dans la même nappe. «On veut seulement récupérer la chaleur, sans appauvrir la nappe», explique Claire Boudry, ingénieure d'exploitation sur le site. Et sans impact majeur sur la température de ce gisement de chaleur. «En trente ans on perd 0,1°C», précise l'ingénieure. La géothermie n'implique en effet «qu'un échange calorifique, pas un échange de matière» : une fois l'eau passée dans les échangeurs pour alimenter le RCU, elle repart dans la nappe.
+
+La géothermie est par ailleurs une source d’énergie qui présente de très nombreux avantages. À la différence des autres énergies renouvelables, comme le solaire et l'éolien, la géothermie ne dépend pas des conditions atmosphériques, car avec un noyau à environ 5000°C, le sous-sol de notre planète est toujours chaud. «En moyenne, le gradient géothermique [le taux d'augmentation de la température du sous-sol à mesure qu'on s'éloigne de la surface, ndlr] est de trois degrés tous les cent mètres en France», précise Claire Boudry. En creusant, on trouve toujours de la chaleur. En outre, exploiter la géothermie produit peu de gaz à effet de serre.
+
+Cette solution a donc le vent en poupe dans la métropole bordelaise. Par ailleurs, selon l'Agence de la Transition Écologique, «le bassin aquitain représente, après le bassin parisien, la deuxième ressource d'énergie géothermique en France». Sylvie Gentier, directrice du programme transition énergétique et espace souterrain du bureau de recherches géologiques et minières (BRGM), précise toutefois que «les réservoirs géothermiques présentent l'intérêt d'avoir une durée de vie de plusieurs années (30 à 80 ans)», mais que «l'épuisement de cette ressource est possible». Ainsi, «le rythme d'exploitation ne doit pas excéder celui du renouvellement des stocks d'eau».
+
+Rendre potable l’eau géothermale
+
+Outre cette centrale géothermique sur la rive droite, d’autres forages géothermiques existent déjà dans l’agglomération et plusieurs autres devraient voir le jour dans les années à venir. Après les chocs pétroliers de 1973 et 1979, plusieurs projets ont émergé à Bordeaux - notamment dans le quartier de Mériadeck où un puits alimente toujours les immeubles alentours - et dans la métropole, avec par exemple le forage géothermique de la base aérienne 106 à Mérignac, qui va prochainement être étendu aux bâtiments alentour.
+
+Ces anciens projets géothermiques présentent cependant des inconvénients. Ils sont peu productifs par rapport aux projets plus récents (5 gigawattheures pour la centrale de Mériadeck contre 120 GWh pour PGE) et «gâchent» de l’eau potable, explique Christian Guillaume. L’eau utilisée pour chauffer les bâtiments est en effet rejetée dans les égouts, alors qu’elle est quasiment potable. Ce gaspillage est «le fruit de l’histoire», mais pose question aujourd’hui. Des études sont en cours pour que cette eau puisse être valorisée.
+
+Le plan de sobriété de la ville de Bordeaux
+
+La question est d’ailleurs regardée de près pour les futurs projets géothermiques girondins, dont «Métropole Sud», qui sera le plus gros réseau de chaleur de l’agglomération. «Depuis quelques années, on réfléchit sur les projets géothermiques futurs pour ne pas réinjecter l’eau dans la nappe mais pour s’en servir, soit dans la nappe d’eau potable, soit directement dans le réseau», explique Christian Guillaume. Le projet «Métropole Sud» envisage donc de traiter l’eau géothermale et de la réinjecter ensuite dans le réseau d’eau potable.
+
+Un autre projet métropolitain est en cours, au Grand Parc, où existe déjà un forage géothermique. Dans ce quartier, le réseau de chaleur urbain était jusqu’à présent alimenté en gaz. «L’idée est de le transformer pour que plus de 80% de la chaleur soit fournie par des énergies renouvelables : la géothermie et un complément en biomasse», annonce Claudine Bichet, première adjointe du maire écologiste de Bordeaux, Pierre Hurmic, et vice-présidente de la métropole. «Ce projet alimentait exclusivement les bâtiments du Grand Parc mais il va être étendu. On va passer de 6000 logements approvisionnés à environ 20.000», précise l’élue. Ce nouveau réseau à base de géothermie devrait être mis en service d’ici 2025.
+
+Un investissement financier conséquent
+
+Bordeaux Métropole, avec ses 28 communes, a pour ambition d'être la première métropole à énergie positive d’ici 2050. Depuis 2018, elle collabore donc avec le BRGM pour cartographier la ressource énergétique des sous-sols de l’agglomération. L’objectif est d’inciter les projets privés à se tourner vers la géothermie, en sachant où forer. «La collectivité, à défaut de pouvoir faire tous les projets, les sécurise en apportant cette connaissance du sous-sol», se réjouit Christian Guillaume. Cet hiver, les résultats seront connus et diffusés en open data, afin «que les bureaux d’études, les architectes et les maîtres d’ouvrage aient plus facilement recours à la géothermie».
+
+Le gouvernement aide les particuliers à passer à la géothermie
+
+Le BRGM insiste sur le «potentiel insoupçonné et sous-exploité» des sous-sols girondins, avec des premiers résultats «prometteurs». «Les premières dizaines à centaines de mètres sous la surface pourraient fournir de grandes quantités d'énergie à des températures remarquablement stables», et donc chauffer et rafraîchir des bâtiments tout au long de l’année. Plusieurs forages géothermiques privés existent d’ailleurs déjà à Bordeaux, comme à la Cité du Vin, qui utilise quatre forages peu profonds (à 30 mètres), permettant de répondre aux besoins de rafraîchissement du bâtiment.
+
+L’énergie géothermique comporte malgré tout un inconvénient de taille : elle demande un investissement financier conséquent. Les 43 millions d'euros d'investissements pour «Plaine de Garonne Énergies» ont été entièrement pris en charge par Engie, mais le projet de «Métropole Sud» coûtera environ 85 millions d'euros, dont 28 devraient être financés par la métropole. «Pour que ces projets puissent voir le jour, il faut un prix de chaleur compétitif», expose Christian Guillaume. «Une grande partie de notre travail consiste donc à développer des solutions pour équilibrer économiquement nos projets.» Soumis aux prix de l’énergie concurrente, le gaz, la géothermie peut surtout être rentable dans des quartiers denses et pour des bâtiments récents, comme sur la rive droite de Bordeaux.

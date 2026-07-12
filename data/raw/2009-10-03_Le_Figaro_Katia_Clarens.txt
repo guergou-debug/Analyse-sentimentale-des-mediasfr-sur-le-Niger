@@ -1,0 +1,45 @@
+Le Figaro
+
+Katia Clarens
+
+2009-10-03
+
+
+    La route de l'uranium    
+
+
+    En France, 80 % de l'électricité est issue du nucléaire, énergie née de l'atome d' un minerai unique : l'uranium. Depuis les mines arides du Niger jusqu'au cœur du réacteur, nous avons suivi la route de l'uranium. Et ses métamorphoses. Pour que la lumière soit...
+
+La déflagration retentit, puissante dans le silence du désert rouge, produisant un nuage de poussière compact. 14 heures dans la mine d'uranium à ciel ouvert d'Arlit, au nord du Niger. 45 degrés à l'ombre. Pas d'ombre. Comme chaque jour, une tranche de montagne vient de s'affaisser : du travail pour vingt-quatre heures. A peine le brouillard dissipé, les engins gagnent le terrain, camions, pelleteuses, titans de métal, gigantesques. Planté au pied de l'un d'entre eux, qui dirige les opérations, un homme minuscule s'agite dans le chaos minéral. Un masque accroché sur son nez filtre l'air qu'il respire. A sa ceinture, un respirateur comptabilise l'exposition aux particules alpha issues du radon, un gaz radioactif d'origine naturelle, cancérigène à haute dose - santé sous haute surveillance. Puis les titans acheminent la pierre stérile hors de la fosse. Seule une petite quantité, dont les rayons gamma ont été décelés par les compteurs Geiger, gagnera l'usine située à quelques kilomètres : la roche contenant de l'uranium. Trois à quatre kilos seulement par tonne de minerai. Ici, Areva (détenue à 91 % par l'Etat français), exploitant les deux mines d'Arlit - la seconde étant souterraine -, est le premier employeur privé du pays avec 2 000 salariés. En France, l'uranium du Niger alimente un tiers des 58 réacteurs nucléaires, qui fournissent 80 % de la production électrique. L'usine aussi semble irréelle, cuirassée de tuyaux, quelque part entre Mad Max et le Centre Pompidou. Après avoir été broyée, la roche contenant de l'uranium y subit un processus chimique au cours duquel le précieux minerai est séparé du reste de la matière. Le matériau se transforme, apparaît finalement sous forme d'une terre bouton d'or, pure à près de 75 % : l'uranat que tous appellent yellow cake. Broyé puis enfûté dans des bidons bleus de 600 kilos, l'uranat rejoindra, en camion, le port de Cotonou (Bénin), puis la France.
+
+- Narbonne : la purification
+
+La grande métamorphose démarre alors, processus de transformation de l'uranium naturel en uranium enrichi. Pour y parvenir, trois cycles chimiques seront réalisés dans trois usines implantées au sud de la France. Il s'agit d'atteindre la pureté nucléaire. D'augmenter le pourcentage d'uranium 235 - seul atome fissile naturel -, présent dans le minerai à hauteur de 0,7 %, à une proportion d'environ 4 % nécessaire au fonctionnement des réacteurs (pour le nucléaire militaire, l'enrichissement monte à plus de 90 %).
+
+Première étape à Narbonne dans l'usine Comurhex-Malvési, filiale d'Areva, unique point d'entrée en France du yellow cake. Sur le parc d'entreposage sont empilés les fûts d'uranium bleus venus du Niger. D'autres aussi, jaunes, rouges ou verts acheminés depuis le Kazakhstan, le Canada, l'Australie ou l'Afrique du Sud.
+
+L'usine répond à une double mission : purifier l'uranium, puis lui ajouter quatre atomes de fluor afin de le transformer en tétrafluorure d'uranium (UF4). Une fois encore les installations sont spectaculaires, la colonne de purification s'élevant à 28 mètres. A la sortie, l'UF4 - uranium pur à près de 95 % -, conditionné en citernes sous forme d'une poudre vert sombre, gagne le site du Tricastin.
+
+- Pierrelatte : l'enrichissement
+
+Deux géantes accueillent le visiteur, cheminées aux formes de sablier coiffées d'une vapeur immaculée. D'une superficie de 650 hectares, le Tricastin emploie plus de 2 500 personnes. Ici, l'on produit 23 % de l'uranium enrichi mondial - les trois autres quarts se répartissant à parts presque égales entre les Américains, les Russes et un consortium regroupant Anglais, Hollandais et Allemands. Première escale dans les ateliers de Comurhex-Pierrelatte, au nord-ouest du site, où deux atomes supplémentaires de fluor sont ajoutés à l'UF4, le transformant en UF6. Composé de cristaux transparents, solides à température ambiante, l'UF6 devient gazeux à 60 °C. C'est sous cette forme, par diffusion gazeuse, qu'il sera enrichi.
+
+Salle des machines de l'usine Georges-Besse, 80 °C : les 70 groupes de 20 diffuseurs, gigantesques conduites intestines reliées entre elles, fonctionnent sans discontinuer depuis trente ans. Dans un diffuseur pourvu, en son ventre, de parois de céramique poreuses, on injecte l'UF6. Plus légères, plus rapides donc, les molécules 235 traversent plus aisément les parois. Travail en cascade, le gaz enrichi s'engage dans le diffuseur suivant selon le même procédé, puis dans le suivant, jusqu'à 1 400 fois avant d'atteindre la teneur « commerciale ». Un fonctionnement à très haute consommation électrique, quatre réacteurs étant nécessaires à l'alimentation de l'usine : le plus important client d'EDF en France.
+
+Une charge extrêmement lourde. Ainsi naquit le projet Georges-Besse II, une usine d'enrichissement par centrifugation, technologie plus efficace, que les Allemands, Anglais et Hollandais commencèrent à développer dès les années 70 et dont les performances se trouvèrent accélérées avec l'apparition de nouveaux matériaux nécessaires à la fabrication des centrifugeuses. Comme la fibre de carbone, par exemple. Principe de la centrifugation : faire tourner un rotors à très haute vitesse à l'intérieur d'un cylindre contenant de l'UF6, la vitesse de rotation ayant pour effet de concentrer les molécules les plus légères (235 UF6) vers le centre, propulsant les plus lourdes vers l'extérieur.
+
+Sur le chantier de la nouvelle usine, le niveau d'alerte est maximal. Objectif : éviter toute prolifération. Les centrifugeuses y arrivent démontées en provenance de différents lieux. Le travail d'assemblage est segmenté, les ingénieurs accrédités secret-défense. Plusieurs barrages filtrent le passage du peu de personnel autorisé à accéder à la salle des centrifugeuses, « la forêt », point sensible de la défense nationale. Un projet à 3 milliards d'euros dont la construction a démarré en 2006 et dont l'exploitation pourrait commencer à la fin de l'année.
+
+- Romans : l'assemblage
+
+Pour l'heure, l'UF6 enrichi et refroidi quitte l'usine dans des conteneurs hermétiques. Pas de risque nucléaire à ce stade. C'est de l'uranium que l'on transporte, enrichi, certes, mais de l'uranium seulement. Destination Romans où seront fabriqués les assemblages combustibles qui intégreront le cœur des réacteurs. Un cycle de quatre semaines. Là, l'UF6 chauffé à 90 °C auquel on injectera de la vapeur d'eau et de l'azote est transformé en poudre noire qui, chauffée à 1 780 °C, onze heures durant, sort sous forme de pastilles de dix millimètres de diamètre, lourdes de sept grammes. L'équivalent énergétique de 56 tonnes de charbon... Ici, 250 millions de pastilles sont fabriquées chaque année. Puis introduites dans des tubes de zirconium. Deux cent cinquante tubes seront ainsi assemblés dans un squelette métallique de près de quatre mètres de hauteur. Le combustible est prêt.
+
+- Au cœur du réacteur : la fission nucléaire
+
+Pour activer un réacteur, il faut installer en son cœur 193 assemblages, qui vivront en moyenne quatre années. Puis les bombarder de neutrons. Fission nucléaire : en se cassant, l'atome d'uranium libère deux ou trois neutrons qui, à leur tour, frappent d'autres noyaux. C'est la réaction en chaîne, génératrice de chaleur. Dans le réacteur, une eau à 320 °C, maintenue sous pression, chauffe le générateur de vapeur. C'est cette vapeur qui actionnera les turbines (quel chemin parcouru pour produire de la vapeur !). Des turbines à l'alternateur, jusqu'aux lignes à très haute tension. Puis à haute tension. Les fils électriques, veines irrigant les villages, les villes, l'électricité enfin, gagnant les maisons, les bureaux, les appartements. Actionnez l'interrupteur : lumière...
+
+- La Hague : le recyclage
+
+Il serait formidable que l'histoire s'achève là. Mais tel n'est pas le cas. Car démarre à présent le cycle le plus problématique : la gestion des résidus ultimes qu'aucune technologie ne permet de désactiver et qui contiennent la quasi-totalité de la radioactivité.
+
+A ce jour, 97 % des matières énergétiques présentes dans les combustibles usés sont recyclables. A l'usine de la Hague, près de Cherbourg, on traite les combustibles usés des électriciens français comme étrangers, japonais, allemands, suisses, britanniques, belges, néerlandais... Les résidus ultimes, vitrifiés et conditionnés dans des conteneurs d'acier inoxydable, seront renvoyés dans leur pays d'origine. Ceux provenant des centrales françaises, entreposés dans un bâtiment de stockage. 2 393 m3 représentant la totalité des résidus ultimes français des trente dernières années. C'est peu. C'est trop. La recherche continue. Tout comme celle, indispensable, ayant trait au dévelopement des énergies propres.

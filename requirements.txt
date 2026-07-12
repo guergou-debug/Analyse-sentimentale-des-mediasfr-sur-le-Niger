@@ -1,0 +1,8 @@
+pandas
+numpy
+nltk
+spacy
+textblob
+textblob-fr
+matplotlib
+seaborn

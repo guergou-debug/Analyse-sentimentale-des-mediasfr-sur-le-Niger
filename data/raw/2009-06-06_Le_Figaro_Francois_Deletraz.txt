@@ -1,0 +1,43 @@
+Le Figaro
+
+François Delétraz
+
+2009-06-06
+
+
+    Disparition du vol AF 447 : questions sur un crash mystérieux    
+
+
+    Alors que les recherches se poursuivent, les experts tentent de comprendre comment l'Airbus A330 d'Air France a pu se désintégrer en plein vol. Un accident très surprenant, pour ne pas dire bizarre.
+
+Avec le crash de son vol 447 Rio-Paris, Air France fait face au plus grand drame humain de son histoire. Un drame d'autant plus incompréhensible qu'il est aujourd'hui inexpliqué. Comment un avion en parfait état de marche, aux mains de pilotes très compétents et expérimentés, peut-il disparaître ainsi d'une seconde à l'autre ? Nécessaire et évidente interrogation, mais qui n'est pas la seule. A toutes les questions que pose ce drame, nous allons tenter de répondre. Le plus sereinement possible.
+
+Pourtant, si les familles et le personnel de la compagnie sont sous le choc, les investisseurs ne semblent pas prendre peur et abandonner le navire. Le titre de la compagnie tricolore a même pris de la valeur depuis l'accident. Car ce terrible événement ne doit pas faire oublier que l'avion reste le moyen de transport le plus sûr et qu'Air France fait partie des très bons élèves. Après le crash du Concorde, la compagnie n'avait constaté aucun mouvement d'annulations de réservations. Reste aujourd'hui l'enquête qui s'ouvre et qui sera rendue plus compliquée par le manque d'informations. Le surprenant silence des pilotes de l'Airbus A330-200 est d'ores et déjà un indice très important : tout s'est passé très vite, trop vite pour qu'ils puissent lancer une alerte.
+
+--La foudre peut-elle abattre un avion en croisière?
+
+La réponse est non. Tous les avions de ligne sont frappés plusieurs fois par la foudre au cours de leur existence. Cette donnée est en effet prise en compte par les constructeurs, qui installent sous la carlingue une sorte de grillage métallique afin de créer la fameuse cage de Faraday qui protège l'appareil des atteintes radioélectriques. Un système indispensable surtout pour les avions récents, de plus en plus souvent construits en matériaux composites. L'Airbus A330, qui est de conception plus ancienne et a effectué son premier vol il y a plus de dix ans, était essentiellement fabriqué en métaux légers, avec seulement 10 % de matériaux composites. Grâce à ce dispositif, «la foudre peut toucher un avion, mais elle est écoulée comme si elle continuait son chemin, le plus souvent sans grand dommage», précise un membre du Syndicat des pilotes de ligne. La thèse avancée par Pierre-Henri Gourgeon, le directeur général d'Air France, dans les premières heures suivant la catastrophe, attribuant à la foudre la cause de cet accident, semble donc fort peu plausible.
+
+Sauf s'il s'agit d'un attentat ou d'un choc, les causes d'un tel accident ne peuvent être que multiples, et la foudre n'est qu'un des éléments à prendre en compte. On serait alors typiquement dans le cas de figure exposé par le chercheur britannique James Reason, grand spécialiste de la gestion du risque qui, avec sa théorie des « trous de gruyère », explique qu'il faut une succession d'événements ou de négligences pour que l'accident survienne.
+
+--Un avion peut-il résister aux tumultes d'un cumulonimbus?
+
+Difficilement. Ce nuage dans lequel se forment les orages est en effet comme une tornade, avec des courants descendants qui peuvent précipiter un avion vers le sol et des courants ascendants d'une telle force qu'ils peuvent soulever un aéronef vers des alti tudes vertigineuses. Aucun avion n'est conçu pour résister à de telles contraintes et les pilotes les évitent systématiquement.
+
+--L'avion pouvait-il amerrir?
+
+L'exploit de l'A320 de US Airways, dont les réacteurs avaient été endommagés au décollage par des oiseaux et qui a réussi à amerrir sur l'Hudson, sous les yeux des New-Yorkais stupéfaits, n'est pas réalisable en pleine mer. Chaque vague constitue un obstacle, un véritable mur qui désin tègre un avion, dont la vitesse à l'atterrissage ne peut descendre en dessous de 250 km/heure.
+
+--Comment se fait-il que l'on ait reçu des messages automatiques en provenance de l'avion alors qu'aucun contact n'était établi avec le pilote?
+
+Les avions sont équipés du système Acars (Aircraft Communications Addressing and Reporting System), qui est un système automatique de transmission de données entre l'appareil et le sol. Il sert surtout à transmettre des données techniques qui permettent par exemple aux services de maintenance des compagnies aériennes de se tenir prêts pour les éventuelles réparations à effectuer à la prochaine escale. Dans le cas du vol AF 447, la compagnie a reçu une alerte automatique de dépressurisation de la cabine et de panne générale d'électricité, d'où l'on peut conclure que la violence et la rapidité du crash ont sans doute empêché les pilotes de prévenir le sol des difficultés rencontrées. Par exemple une dépressurisation subite, qui aurait annihilé toutes les facultés humaines alors que les machines pouvaient encore fonctionner.
+
+--Retrouvera-t-on les boîtes noires?
+
+La durée d'émission du signal de repérage des boîtes noires est de trente jours, ce qui est fort peu. Ainsi, pour l'accident de Flash Airlines en janvier 2008 à Charm el-Cheikh, alors que l'on connaissait l'emplacement exact de l'impact et que les eaux n'étaient profondes que de 1 000 mètres, il a fallu quinze jours pour récupérer les boîtes noires (qui sont en fait orange). Au moment du crash, l'avion du vol Rio-Paris se trouvait au-delà du plateau continental, donc au-dessus d'eaux bien plus profondes.
+
+--Peut-il s'agir d'un attentat?
+
+Une telle soudaineté de l'accident avec un avion particulièrement sûr (600 exemplaires sont actuellement exploités) appartenant à une compagnie qui ne lésine pas sur la maintenance (la dernière visite d'entretien sur cet appareil date du 16 avril 2009) pourrait nourrir cette thèse. Du crash du 747 de la Pan Am au-dessus de Lockerbie en 1988 à celui du DC10 d'UTA au-dessus du Niger l'année suivante, l'histoire de l'aéronautique est en effet parsemée de telles tragédies. A cette différence près que les bagages de soute sont désormais contrôlés (l'ont-ils été systématiquement à Rio ?). Mais aucun groupe n'a revendiqué cette action à l'heure où nous mettons sous presse.
+
+La manière dont seront éparpillés les débris donnera aux enquêteurs de grandes indications : s'ils sont répartis sur un large périmètre, la thèse de l'explosion prévaudra, s'il sont rassemblés sur un périmètre plus restreint, c'est celle du choc qui l'emportera. Choc avec quoi ? Si un autre avion semble peu probable, on ne peut totalement exclure l'hypothèse d'un missile.

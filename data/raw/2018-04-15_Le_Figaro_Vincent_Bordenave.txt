@@ -1,0 +1,23 @@
+Le Figaro
+
+Vincent Bordenave
+
+2018-04-15
+
+
+    Le menu des dinosaures du Crétacé révélé par le calcium    
+
+
+    En analysant le calcium contenu dans les dents et les écailles, une équipe de chercheurs français a réussi à dévoiler le menu de certains dinosaures.
+
+Les dinosaures respectaient le garde-manger de leurs congénères. C'est, en substance, le résultat des études publiées dans The Royal Society Publishing et menées par une équipe de chercheurs français mêlant paléontologue et géochimiste du CNRS. À partir de fossiles des dépôts de Gadoufaoua au Niger (datés d'environ 113 millions d'années) et de la formation des Kem-Kem au Maroc (100 millions d'années), l'équipe a analysé le calcium des dents et des écailles de 73 individus, et a réussi à retracer le régime alimentaire de plusieurs espèces de dinosaures différentes.
+
+Au cœur de la méthode de travail les isotopes de calcium. «Pour faire simple, un élément chimique peut exister sous des versions de masse différente, c'est ce qu'on appelle un isotope,» explique Auguste Hassler, chercheur à l'ENS Lyon et premier signataire de l'article. «Chaque organisme a une composition isotopique du calcium qui lui est propre, le calcium qui le compose est donc plus ou moins lourd, ce qui est mesurable.» Chez les vertébrés, le calcium provient quasi-exclusivement de l'alimentation. Mesurer la composition isotopique de ce calcium permet donc d'obtenir des informations sur le régime alimentaire de l'organisme, que ce calcium provienne d'une proie pour le cas d'un prédateur, ou du lait maternel pour le cas d'un nourrisson. Les dents d'un individu sont formées avec ce calcium et retiennent donc cette information sur l'alimentation. Pour un nourrisson, les dents sont donc composées du calcium contenu dans le lait qu'il consomme.
+
+Contrairement aux mammifères, les dents des reptiles se renouvellent régulièrement. Le calcium qui compose les dents porte donc une signature qui dépend de son régime alimentaire à un moment précis, même si celui-ci peut changer pendant la durée de sa vie. «En analysant le calcium des dents, ou des écailles, on sait donc de quoi les dinosaures se nourrissaient et on arrive à reconstituer leur chaîne alimentaire,» détaille Auguste Hassler. «On utilise moins les os, car avec le temps ils sont souvent plus altérés.»
+
+Montre-moi tes dents, je te dirais qui tu as mangé.
+
+À mesure qu'on avance dans la chaîne alimentaire la composition isotopique du calcium change de manière régulière. Un herbivore qui mangera une plante portera dans ses dents un calcium de composition unique, et il en sera de même pour le carnivore qui le dévorera. «La signature isotopique du calcium des dents et des os des herbivores est particulière, mais le calcium est moins concentré dans les plantes que dans les dents, et se préserve moins bien en fossilisant,» rajoute le chercheur. «On sait quand un animal se nourrissait de plante, mais il est difficile de savoir de quelle plante il s'agissait pour des fossiles.»
+
+Pour revenir au cas de l'étude récemment publiée. Certains fossiles exceptionnels, présentant des traces de morsure, avaient déjà livré des indices sur l'alimentation des dinosaures ; mais ces témoignages restent rares. Cette nouvelle méthodologie a permis de comprendre comment autant de prédateurs pouvaient vivre en même temps sans se faire concurrence dans la course aux denrées. «C'est une hypothèse qu'on avait déjà avant de commencer ces travaux,» explique Auguste Hassler. «Mais ces analyses permettent de dresser un schéma très précis de qui mangeait qui il y a 100 millions d'années.» Des grands dinosaures carnassiers chassaient préférentiellement des proies terrestres telles que les dinosaures herbivores, tandis que d'autres, comme les spinosaures étaient plutôt piscivores. Le crocodile géant (Sarcosuchus imperator) qui peuplait les fleuves de l'époque mangeait quant à lui viandes et poissons. Les différents prédateurs évitaient ainsi la compétition et pouvaient coexister grâce à un partage subtil des ressources alimentaires.

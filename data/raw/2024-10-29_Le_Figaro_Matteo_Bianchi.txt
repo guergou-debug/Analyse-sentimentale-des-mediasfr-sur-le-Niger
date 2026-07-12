@@ -1,0 +1,25 @@
+Le Figaro
+
+Matteo Bianchi
+
+2024-10-29
+
+
+    Comment l’application de running Strava trahit les déplacements d’Emmanuel Macron    
+
+
+    En utilisant l’application lors de déplacements diplomatiques, la garde rapprochée du président dévoile des informations sur les lieux de résidence du président, révèle Le Monde.
+
+Et si un simple jogging pouvait révéler le lieu de résidence d’Emmanuel Macron lors d’un voyage diplomatique. Dimanche 27 octobre, une enquête du journal Le Monde  a révélé qu’en consultant les itinéraires des courses à pied partagés par les gardes du corps du président sur l’application Strava, les journalistes ont eu accès aux hôtels dans lesquels séjournaient François Hollande et Emmanuel Macron entre 2016 et 2024. Ici, pas de piratage ou de vol de données personnelles mais bien des positions visibles par tout le monde grâce à l’application de running qui permet aux coureurs partager leurs performances.
+
+Lors des voyages diplomatiques, les agents de sécurité arrivent dans l’hôtel où le chef de l’État séjourne quelques jours avant, pour assurer la sécurité du périmètre. Les journalistes du Monde ont ainsi découvert que douze d’entre eux partaient courir le matin et partageaient leur itinéraire de course sur Strava. Il leur a suffi de vérifier les lieux de départ et d’arrivée de chacun d’eux pour connaître l’endroit où allait séjourner Emmanuel Macron, avant même son arrivée.
+
+«Entre de mauvaises mains, tous ces éléments pourraient être utilisés pour faire pression» sur la garde rapprochée de l’Élysée, explique le journal. De plus, les données personnelles des agents sont visibles dans leur profil, comme leur nom complet, leur visage ou même des photos de leur famille. Contactée par Le Monde, l'Élysée a répondu que les risques pour la sécurité du président étaient «très faibles».
+
+Des risques «très faibles»
+
+Les journalistes ont également constaté que d’autres employés de la résidence présidentielle comme le pâtissier, le responsable des Ressources Humaines ou des membres du cabinet, utilisaient aussi cette application et partageaient des informations personnelles. Des éléments qui pourraient être utilisés pour les menacer et mettre à mal la sécurité du président.
+
+Ce n’est pas la première fois que Strava est mentionné pour une faille de sécurité. En 2018, la présence française au Niger avait été révélée par les itinéraires partagés par les soldats qui utilisaient l’application. C’était aussi le cas pour une base militaire américaine en Irak.
+
+Il est toutefois possible de contrer ces failles tout en utilisant l’application. Le réseau social permet en effet de partager ses performances sans partager l’itinéraire. Pour cela, il suffit désactiver le GPS. Il est aussi possible de masque l’affichage du point d’arrivée et de départ.

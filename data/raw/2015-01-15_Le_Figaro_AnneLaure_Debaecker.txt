@@ -1,0 +1,45 @@
+Le Figaro
+
+Anne-Laure Debaecker
+
+2015-01-15
+
+
+    #JeSuisCharlie: la force de frappe des hashtags    
+
+
+    FIGAROVOX/ENTRETIEN - Relayé plus de 6 millions de fois entre le 7 et le 12 janvier sur Twitter, #JeSuisCharlie a suscité un engouement mondial qui souligne le développement de l'activisme sur le Web. Marie-Amélie Putallaz éclaire cette facette inédite des réseaux sociaux.
+
+Marie-Amélie Putallaz est Responsable social media au Figaro.
+
+L'activisme en ligne est devenu une forme nouvelle de militantisme. Sur Twitter, les hashtags au service d'une cause se sont multipliés. L'enlèvement de 200 lycéennes par Boko Haram au Niger avait ainsi entrainé la création du hashtag #BringBackOurGirls qui a suscité un emballement planétaire, mais ne semble pas avoir été accompagné d'effets réels. Twitter est-il donc un outil efficace pour le militantisme? Dans quelle mesure?
+
+Twitter est un extraordinaire outil de militantisme si le but d'un activiste est d'attirer l'attention des médias sur un sujet qui lui tient à cœur. S'il parvient à donner de la visibilité à le faire apparaître dans les sujets les plus commentés du moment -les fameux trending topics- alors il accrochera forcément le regard des journalistes, qui gardent les yeux rivés sur Twitter. Et finira sans doute par déclencher un ou plusieurs articles sur «ce nouveau tag qui fait le buzz sur Internet».
+
+Dans le cas du tag #BringBackOurGirls , de nombreuses personnalités ont même joué le jeu de Twitter et d'Instagram, jusqu'à une photo devenue célèbre postée par Michelle Obama elle-même (avec 57 000 retweets!). De quoi assurer une forte exposition à cette campagne -plus d'un million de tweets en une semaine à peine, suivis de centaines d'articles de la presse internationale. Mais en effet, à l'heure actuelle, la libération n'a pas eu lieu... Était-ce pour autant inutile? Pour plusieurs blogueurs américains (sur Slate.com et sur le Washington Post, notamment), le simple fait d'avoir attiré l'attention du monde sur ces enlèvements suffit à dire que l'activisme “par hashtag” est tout sauf inutile.
+
+Certaines campagnes (qui ne sont d'ailleurs pas toujours lancées comme des campagnes, mais sont un tweet spontané sur lequel les utilisateurs rebondissent) n'ont toutefois pas de but aussi précis. On peut citer l'exemple de #BeenRapedNeverReported, qui a aidé à libérer la parole de femmes violées qui n'avaient jusqu'ici jamais parlé de leur agression.
+
+Quel est le profil de ces «cyber-militants»?
+
+Tout le monde peut être appelé à relayer un #tag qui correspond à une cause qui lui tient à cœur avec un simple retweet… Quant aux “lanceurs” de #tags, ils le sont parfois malgré eux. C'est un peu ce qui s'est passé avec les journalistes qui ont lancé la mobilisation autour de #BeenRapedNeverReported , mais aussi avec le graphiste à l'origine de #JeSuisCharlie, qui avoue aujourd'hui être dépassé par l'ampleur qu'a pris sa création.
+
+Le #JeSuisCharlie a été récupéré par de nombreuses marques (ce qui a fait un bad buzz pour certaines comme les3Suisses ): plutôt que de servir une cause, les hashtags ne risquent-ils pas de servir uniquement à une récupération commerciale ou opportuniste? Quelle utilisation en faire pour les community managers?
+
+Pour un community manager, l'émergence d'un tag aussi fort que #JeSuisCharlie est un casse-tête. Difficile d'en faire abstraction, surtout lorsque les événements sont de l'ampleur de ceux qui ont secoué la France la semaine dernière. Certains community managers m'ont expliqué qu'ils avaient tout simplement arrêté toute communication via les réseaux sociaux pour certains de leurs clients jusqu'à ce que l'actualité reprenne son cours -et que le #tag soit donc moins présent. D'autres ne se voyaient pas s'exprimer sans avoir une pensée pour les victimes de ces drames. Mais comment bien faire? Ils ont dû longuement réfléchir à la bonne manière d'intégrer le visuel ou le tag pour ne pas essuyer les mêmes critiques que les 3 Suisses. Dans le cas de #JeSuisCharlie, de nombreux médias -dont Le Figaro- ont finalement simplement changé les couleurs de leur logo en noir et blanc sur les réseaux, ou y ont ajouté un petit bandeau noir. C'est la stratégie qu'a également adopté Carrefour, par exemple.
+
+Dans tous les cas, la tentation du newsjacking -le fait de se saisir d'une actualité pour parler de sa marque sur les réseaux sociaux- n'est effectivement jamais loin… Et n'est pas sans danger -les exemples sont nombreux: récemment, un comparateur d'assurances a dû faire face à de nombreux messages agressifs après avoir tenté de récupérer la mort de Christophe de Margerie pour faire sa pub.
+
+Twitter tient-il plus de la plate-forme de relai d'opinion ou est-il un véritable média à part entière?
+
+Si par ‘média', on entend, au sens premier du terme, un moyen de diffusion, une plateforme d'expression, de débats, d'affrontements d'idées, alors oui, certainement. Mais, contrairement aux radios, télévisons, journaux, sites Internet et autres, il ne s'agit pas de plateforme de production d'information. Les journalistes, d'ailleurs, savent très bien utiliser Twitter pour nourrir leur travail quotidien, sans qu'il n'y ait concurrence entre les deux espaces.
+
+Face au #JeSuisCharlie, de nombreux autres hashtags ont émergé dont le sinistre #JeSuisKouachi. On semble assister à une véritable guerre sur les hashtags. Roger Cukierman, président du CRIF a déclaré que le fait que Twitter n'ait pas censuré les tags #JeSuisKouachi était une «incitation au crime», notamment puisque de nos jours les jeunes sont éduqués via les réseaux sociaux. Que penser de cette affirmation? Peut-on et doit-on contrôler les réseaux sociaux?
+
+La demande de «contrôle» des réseaux formulée notamment par certains politiques est une demande double. Il y a un volet légal: quelqu'un qui tient des propos faisant l'apologie du terrorisme sur Twitter, par exemple, peut aujourd'hui être condamné pour ses messages. Ce n'était pas évident il y a encore quelques années et, en 2012, le cas du tag #UnBonJuif avait posé de nombreuses questions: quelle responsabilité pour le réseau social? Pour l'auteur du propos? Twitter pouvait-il se dédouaner en invoquant une loi américaine? Aujourd'hui, les procédures contre les internautes qui ont tenu des propos cautionnant les actions des frères Kouachi sont déjà engagées.
+
+Il y a également un volet modération, fortement compliqué par le caractère international des réseaux sociaux. Twitter, comme Facebook, ne retire des contenus qu'a postériori et se base principalement sur les signalements de ses internautes. La question est de savoir si ce système est suffisant... Facebook, par exemple, tente désormais de communiquer sur ses règles, très souvent mal comprises par les utilisateurs, qui ont des attentes différentes suivant leur pays. Les Français ont du mal à comprendre pourquoi un tableau comme L'Origine du monde n'a pas sa place sur Facebook alors qu'un groupe ouvertement homophobe peut grossir au fil des jours sans être inquiété. Ce qui peut être considéré dans certains pays comme une incitation au crime relève de la liberté d'expression ailleurs.
+
+Quant à l'éducation des jeunes via les réseaux sociaux, il faut rappeler que, théoriquement, Facebook n'est par exemple ouvert qu'au plus de 13 ans. Un paradoxe, quand on sait que de nombreux bébés ont déjà une existence sur les réseaux sociaux avant même leur naissance… et la barrière de l'âge limite est souvent franchie. Bref, autant de raisons pour ne pas laisser les plus jeunes livrés à eux-mêmes sur le Web et les réseaux. Twitter donne même des conseils de sécurité pour les parents. En 2012 déjà, la directrice de l'association de protection de l'enfance sur Internet e-Enfance suggérait par exemple aux familles la création d'un profil lié parents-enfants, comme «un sas pour apprendre à communiquer sur le Net.»
+
+Avertissement de modération: Nous vous rappelons que vos commentaires sont soumis à notre charte et qu'il n'est pas permis de tenir de propos violents, discriminatoires ou diffamatoires. Tous les commentaires contraires à cette charte seront retirés et leurs auteurs risquent de voir leur compte clos. Merci d'avance pour votre compréhension.

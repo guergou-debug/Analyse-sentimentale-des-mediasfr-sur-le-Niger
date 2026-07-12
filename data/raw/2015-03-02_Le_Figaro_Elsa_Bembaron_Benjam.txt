@@ -1,0 +1,333 @@
+Le Figaro
+
+Elsa Bembaron, Benjamin Ferran et Didier Sanz
+
+2015-03-02
+
+
+    Samsung Galaxy S6, Wiko Watch, HTC One M9 : toutes les nouveautés du Mobile World Congress    
+
+
+    Samsung, HTC, Microsoft ou encore Sony présentent leurs nouveautés au Mobile World Congress de Barcelone. Le Figaro vous propose de suivre ce rendez-vous en direct.
+
+jeudi 05 mars 2015 - 13H32
+
+Merci d'avoir ce suivi ce direct
+
+Cette couverture du Congrès mondial des mobiles 2015 s'achève. Merci d'avoir été encore une fois très nombreux à nous suivre sur cette page, sur Twitter, et de nous avoir aussi accompagnés sur le nouveau compte Snapchat du FigaroTech.
+
+
+
+À l'heure des bilans, voici ce que nous retenons de cette édition du salon:
+
+• Le retour de Samsung. Dimanche soir, nous écrivions sur "Le réveil de Samsung dans les smartphones". Après un S5 tiède, où Samsung semblait s'être endormi, les Galaxy S6 et S6 Edge ont séduit, aussi bien par leur design que par le soin apporté au logiciel.
+
+• Le salon de l'horlogerie. Les principaux fabricants de smartphones ont maintenant leur montre connectée. Durant cette édition, Huawei et Wiko ont présenté leur "Watch", tandis que LG a perfectionné la sienne. La tendance est au style classique, c'est-à-dire à un cadran de forme ronde. Tout le contraire de l'Apple Watch, qui sortira le mois prochain.
+
+• Bousculade sous les 250 euros. L’offre de smartphones milieu de gamme, avec un prix allant de 150 euros à 250 euros a explosé. Les clients sont de plus en plus nombreux à opter pour des forfaits sans engagement et donc des smartphones sans subvention. Ensuite, la demande dans les pays émergents se tourne avant tout vers l’entrée et le moyen de gamme. Samsung, LG, HTC, Sony, Huawei, ZTE, Wiko sont tous présents. Seule exception : Apple, le seul à pouvoir s’offrir le luxe de négliger cette clientèle.
+
+• La 4,5G. Elle n'existe pas encore, mais tous les équipementiers y pensent déjà. Elle préfigure ce que sera la 5G : de l'agrégation de fréquence combinée à l'utilisation de plusieurs technologies (4G et Wi-Fi) pour optimiser la qualité, la rapidité et la fiabilité des connexions. L'agrégation de fréquences consiste à utiliser plusieurs bandes de fréquences GSM simultanément pour une même connexion. La 4,5G est expérimentée par Alcatel-Lucent, Ericsson et Huawei, tandis que les fabricants de composants comme Qualcomm travaillent à la mise ou point des composants qui équiperont les téléphones.
+
+• Cap sur la sécurité. Les révélations d'Edward Snowden ont laissé des traces. La sécurité est omniprésente au Mobile World Congress. On a parlé ici du système de reconnaissance d'empreintes digitales par ultrasons de Qualcomm. Dans les huit halls, de nombreux éditeurs proposaient des solutions de protection logicielle ou matérielle. Cela ne tient pas du hasard si toute la première partie du stand de Samsung était dédiée à Knox, sa solution de protection des données d'entreprises sur les smartphones.
+
+jeudi 05 mars 2015 - 12H40
+
+L’américain AT & T s’invite dans les voitures en Europe
+
+La concurrence n’arrive pas toujours là où elle est attendue. Un cinquième opérateur télécoms va faire son entrée sur le marché français, via l’automobile. Les futurs acheteurs d’une Opel deviendront des clients de l’opérateur américain AT & T, parfois sans même le savoir. AT & T et GM, la maison mère d’Opel, viennent de signer un accord au terme duquel les cartes SIM de l’opérateur seront embarquées dans les voitures de la marque allemande. Pour développer son service, AT & T, qui ne dispose pas de son propre réseau mobile en Europe, va s’appuyer sur des partenariats avec les grands opérateurs européens, comme l’a fait Amazon pour assurer le téléchargement de livres sur les tablettes Kindle. Ce faisant, l’américain va donc devenir un opérateur global en Europe avec une offre destinée au grand public. Peu importe le lieu de production de la voiture et le pays dans lequel elle roulera, la connexion fonctionnera.
+
+
+
+Avoir une carte SIM dans la voiture ne permet pas simplement de téléphoner depuis son véhicule. C’est aussi le fondement de la voiture connectée, qui un jour sera autonome. Aux États-Unis, GM, toujours en partenariat avec AT & T, a ainsi développé des services qui permettent au conducteur d’accéder à distance au réglage de la climatisation ou de contrôler ¬depuis son smartphone, le niveau de carburant ou la pression des pneus. Certes, la législation n’autorise pas encore le pilotage d’un véhicule depuis son smartphone, comme l’a déjà fait ¬James Bond. Mais techniquement, c’est déjà possible. Rapidement, les ¬voitures seront aussi capables de communiquer entre elles et avec leur environnement. Le principal objectif étant d’améliorer la sécurité des occupants et de fluidifier le trafic urbain.
+
+jeudi 05 mars 2015 - 12H15
+
+Nos impressions sur le casque HTC Vive sont en ligne
+
+L'une des démonstrations les plus impressionnantes de ce Mobile World Congress se tenait à l'abri des regards. HTC a invité quelques médias, dont Le Figaro, à essayer le casque de réalité virtuelle, le Vive, qu'il a dévoilé dimanche dernier à Barcelone. Ce casque est conçu en association avec l'éditeur de jeux vidéo Valve. Il s'agit assurément de la meilleure expérience de réalité virtuelle que nous ayons pu expérimenter. Nous vous expliquons pourquoi dans cet article: "On a testé le HTC Vive, le plus spectaculaire des casques de réalité virtuelle".
+
+mercredi 04 mars 2015 - 17H38
+
+Une forte présence française à Barcelone
+
+Le coq de la French Tech est à nouveau monté sur ses ergots à l'occasion d'un grand salon international dédié à la technologie. Après le show lors du salon de Las Vegas, place à la démonstration Ã Barcelone. Au total, plus de 150 entreprises françaises ont fait le déplacement. Elles ont été saluées mardi par la secrétaire d'État au Numérique, Axelle Lemaire, venue passer la semaine à Barcelone à l'occasion de ce congrès.
+
+Les poids lourds du mobile et des télécoms, comme Oberthur, Gemalto, STMicroelectronic, sans oublier Orange, un des principaux opérateurs en Espagne, sont venus présenter leurs nouveautés. On a parlé dans ce direct du smartphone Firefox à 40 dollars pour l'Afrique, ou du stick TV, rival du Chromecast développé par l'opérateur.
+
+Le stand de la French Tech trône en bonne position au milieu du hall 5, avec son lot de start-up représentatives du savoir-faire national : Oledcomm, et son LiFi (transmission de données par la lumière), Famoco, qui présente un boîtier pour sécuriser les transactions NFC. Thing & Go se taille un beau succès avec ses écrans NFC : le français a développé une solution qui permet de transformer un téléviseur en écran interactif. Les distributeurs et centres commerciaux ne sont pas les seuls à apprécier les idées de Think & Go, Samsung a manifesté vif intérêt.
+
+Plus loin dans le hall 8, celui des applications mobiles, on trouve à nouveau une forte présence française. Des spécialistes de la publicité et du marketing mobile exposent leur savoir-faire. C'est là-bas que l'on trouve les stands de Criteo ou de Teads, ainsi que deux autres stands estampillés French Tech. Quant à Sigfox, dont les géants américains regardent de près le réseau télécom dédié à l'Internet des objets, il est en bonne place dans le nouveau hall 8.1, en bout du salon.
+
+mercredi 04 mars 2015 - 16H53
+
+Acer, leader sur les Chromebook
+
+Acer continue de faire la course en tête sur le marché des Chromebook, avec une part de marché proche de 35%, soit quelque deux millions de terminaux vendus l'année dernière. "Le Chromebook est un phénomène très anglo-saxon, avec des contenus essentiellement en anglais", souligne toutefois Emmanuel Fromont, président de Acer, Europe Moyen-Orient Afrique. "Les utilisateurs de Chromebook partent du principe qu'ils disposeront d'un réseau WiFi partout. Ce qui n'est pas le cas des Européens". Une réponse pourrait être apportée avec le lancement d'un Chromebook 3G/4G. Acer devrait aussi commercialiser des Chromebook avec des écrans plus grands.
+
+mercredi 04 mars 2015 - 15H30
+
+Wiko cherche à percer chez les opérateurs
+
+Outre sa montre, Wiko annonce deux nouveaux smartphones 4G au Mobile World Congress. Vendus moins de 300 euros, ils occuperont le haut de sa gamme.Le premier, le Wiko Star, se distingue par une épaisseur de seulement 5,1 millimètres, pour 98 grammes. Contrairement à la plupart des autres smartphones Wiko, il ne dispose que d'un seul compartiment de carte SIM. Cela devrait faciliter sa distribution par les opérateurs. Actuellement, seul un modèle Wiko, le Rainbow 4G, est proposé par Bouygues Telecom.La quasi-totalité des ventes e Wiko se fait dans les hypermarchés ou sur Internet. Sur ces canaux, qui représentent une bonne moitié des ventes, il est le numéro deux français derrière Samsung, avec 19% de parts de marché et 2,5 millions de pièces commercialisées en 2014. "Nous avons rencontré tous les opérateurs à Barcelone, notre objectif est d'aller plus loin", explique Michel Assadourian, directeur général de Wiko.Le second smartphone annoncé par Wiko, le Pure, comprend lui deux slots pour cartes SIM, dont l'une peut être utilisée pour étendre la mémoire avec une carte SD. Son capteur photo (13 megapixels) est plus performant que le Star. Son processeur octocœur devrait aussi s'avérer plus performant. Le design est d'un seul bloc (unibody). "On voulait des téléphones plus travaillés avec un design plus recherché", poursuit Michel Assadourian, qui refuse s'emmener Wiko dans une surenchère technologique face aux autres gros fabricants de smartphones.
+
+
+
+mercredi 04 mars 2015 - 14H40
+
+Doro lance un réseau social d'entraide pour les séniors
+
+Le spécialiste des smartphones dédiés aux séniors lance un nouveau service "Connect and care", littéralement, "se connecter et prendre soin". "Il s'agit d’un réseau social d'entraide sécurisé, dédié aux personnes âgées", explique Jérôme Arnaud, le PDG de Doro.
+
+Pour en bénéficier, il faut que le sénior soit équipé d'un téléphone Doro. Son entourage, enfants, famille, voisins, peut en revanche disposer de n'importe quel téléphone son Android ou iOS, à condition de télécharger l'application Doro. Comme sur n'importe quel réseau social, les proches demandent à être amis avec la personne âgée, qui les accepte ou pas. Ensuite, lorsque le sénior a besoin d'aide, de quelqu'un qui lui fasse une course, d'un dépannage informatique, il envoie un message. Plusieurs listes de destinataires peuvent être définies. L'envoi d'un message ouvre une session de discussion à plusieurs, afin que tout le monde ne se précipite pas sur la même tâche.
+
+Doro a passé des accords avec des associations de bénévoles, afin d'offrir un soutien aux personnes âgées isolées. Dans ce cas, le sénior reçoit sur le téléphone le nom et la photo du bénévole qui viendra lui apporter son aide. Le service sera lancé cet été, et coûtera trois euros par mois. "Nous répondons à une vraie demande, avec un coût bien moins élevé que celui d'un service de télé assistance classique", estime Jérôme Arnaud.
+
+mercredi 04 mars 2015 - 14H31
+
+Premier aperçu de la montre Wiko Watch
+
+Le français Wiko fait la démonstration à Barcelone de sa première montre connectée, la Wiko Watch. Contrairement aux modèles de Huawei et de LG dont nous avons parlé dans ce direct, il s'agit d'une montre conventionnelle agrémentée d'un traqueur d'activité, et non d'une smartwatch avec écran tactile. Elle se positionne sur le créneau de l'Activité Pop de Withings, autre société française.La montre sait suivre le nombre de pas dans une journée, estimer les calories brulées, jauger la qualité du sommeil et pourra aussi suivre des sessions de natation. Les objectifs sont signalés par de petits LED sous les heures. Par exemple, trois diodes s'allument pour indiquer qu'un objectif d'activité a été rempli à 30%. La montre peut aussi servir à déclencher un appareil photo à distance ou prévenir par une vibration qu'un contact appelle. Elle dispose de deux batteries, avec une autonomie d'un an pour la partie horloge et de 6 à 8 mois pour le traqueur.Une smartwatch à venirCette montre est la première incursion franche de Wiko dans les accessoires. La société marseillaise commercialisait jusqu'alors uniquement des housses ou des coques de protection. Une équipe a été constituée pour cela en fin d'année dernière pour définir les caractéristiques et le positionnement du produit. Wiko a choisi des composants peu coûteux - un cadran en verre et un bracelet en plastique, plutôt que du saphir et du cuir -, pour rester sous les 150 euros. Elle sera disponible en bleu turquoise, rouge, gris et noir au mois de juin.Wiko a développé l'application compagnon qui permettra de synchroniser la montre avec son smartphone. En revanche, la Wiko Watch sera fabriquée par Nevo, une start-up française qui a obtenu un financement de près de 350.000 dollars cet hiver pour créer sa propre montre connectée. Avec cette première montre, Wiko souhaite tester le marché, pour arriver plus tard avec une véritable smartwatch.
+
+mercredi 04 mars 2015 - 13H43
+
+Un smartphone réversible chez Alcatel One Touch
+
+Alcatel One Touch expose cette année l'Idol 3, qu'il présente comme un smartphone "réversible". En fait, le chinois a doté son smartphone de deux haut-parleurs frontaux et de micros, qui rendent le haut et le bas de l'appareil quasi indiscernables. On peut ainsi répondre à un appel en tenant son téléphone en haut ou en bas, indistinctement.L'Idol 3 est disponible en deux tailles d'écran, de 4,7 ou de 5,5 pouces, pour 199 ou 249 euros. À ce prix, on trouve notamment un appareil photo de 13 megapixels au dos et de 8 megapixels en façade et une connexion 4G.
+
+mercredi 04 mars 2015 - 13H28
+
+Netflix teste un nouvel écran d'accueil pour tablette
+
+Netflix en a bien conscience : sa force repose avant tout sur sa capacité à proposer les bons programmes aux bonnes personnes. "En moyenne, nos utilisateurs passent de 90 secondes à deux minutes à choisir ce qu'ils vont regarder", explique Todd Yellin, vice-président Innovation produit chez Netflix, présent à Barcelone. Passé ce délai, le risque est de les voir quitter l'environnement Netflix.
+
+Pour garder captive sa précieuse audience, l'américain continue d'améliorer ses écrans d'accueil. Dès cet été, les consommateurs verront ne première évolution. Dès que le choix d'un programme aura été fait un téléviseur, la lecture vidéo commencera. Le fait de voir les premières images d'un film ou d'une série alors que la fiche technique est encore à l'écran devrait encourager les utilisateurs du service à en poursuivre la lecture.
+
+L'américain teste aussi auprès de quelque 200.000 utilisateurs, sur 57 millions, un nouvel écran d'accueil sur tablette. "La présentation actuelle rappelle celle des magasins traditionnels de location de vidéo. La nouvelle version est plus proche d'une expérience cinéma" explique Todd Yellin. Cette fois, le service met en avant un programme par catégorie (drame, comédie, série…) et lorsque l'utilisateur a fait son choix, quelques images clés de la vidéo se succèdent à l'écran. L'œil étant davantage attiré par les images que par le texte, Netflix mise sur ces nouvelles présentations pour capter l'attention de ses consommateurs.
+
+mardi 03 mars 2015 - 20H47
+
+La reconnaissance d'empreintes au doigt mouillé
+
+C'est l'attraction principale du stand de Qualcomm. Le premier fournisseur de puces pour les smartphones présente une technologie de reconnaissance d'empreintes digitales qui fonctionne par ultrason. La reconnaissance fonctionne même lorsque les doits sont mouillés, ce est rarement le cas sur un iPhone par exemple, qui utilise une technologie tactile capacitive.
+
+Ce capteur crée une carte en trois dimensions du doigt que l'on pose. Il serait beaucoup plus difficile à duper (des chercheurs sont parvenus à déverrouiller un smartphone d'Apple avec une photographie de doigt). Il peut par ailleurs scanner au travers d’une coque de téléphone faite en verre, d'aluminium, d'inox, de saphir ou de plastique, ce qui permettra de diversifier la forme des téléphones utilisant de la reconnaissance d'empreintes.
+
+mardi 03 mars 2015 - 17H44
+
+La Moto 360 se décline à la demande
+
+Il sera bientôt possible de faire fabriquer sa montre connectée Moto 360 sur-mesure, via Moto Maker. Ce programme permet de choisir dès la commande en ligne la taille du boîtier, sa couleur (or, argent, noire), la matière du bracelet et le fond d'écran. Motorola propose déjà ce service pour son smartphone haut de gamme le Moto X.
+
+Parallèlement à cette annonce, Motorola a dévoilé à Barcelone son nouvel accessoire, le Moto Hint. A priori moins glamour qu'une montre connectée, puisqu'il s'agit d'une oreillette Bluetooth, qui se glisse discrètement dans le creux de l'oreille. La véritable astuce de ce petit produit est son étui de rangement qui sert aussi de batterie d'appoint. L'oreillette affiche une autonomie de trois heures et sa boîte permet de gagner dix heures supplémentaires.
+
+L'américain Motorola, racheté par le chinois Lenovo l'année dernière, prévoit d'élargir son offre d'accessoires pour smartphones, tout en restant très discret sur la forme qu'ils prendront.
+
+mardi 03 mars 2015 - 17H24
+
+Ford imagine le vélo connecté de demain
+
+Le meilleur moyen d’optimiser ses déplacements en voiture? C’est… le vélo, estime Ford qui vient de dévoiler au Congrès des mobiles de Barcelone un projet plutôt original. Il s’agit d’un vélo électrique connecté, ultraléger et démontable, conçu pour être utilisé conjointement avec la voiture, voire avec les transports en commun. Rejoignez la gare en voiture, montez dans le train avec votre vélo sous le bras, puis terminez le trajet en vélo sans forcer grâce à son moteur électrique : telle est l’idée du constructeur américain, qui se voit moins en fabricant de voitures qu’en «fournisseur de mobilité», selon un porte-parole.
+
+Facile à plier, le vélo en question se transporte facilement dans les transports en commun, s’emporte sans problème à la main (il pèse 14 kilos) et peut même se recharger dans la voiture pendant qu’elle roule. Une fois réassemblé, il permet de parcourir 35 km sur batterie avant recharge. Malin, il s’associe à une application pour smartphone qui fait office de GPS original. Pour indiquer la direction à suivre sans obliger à regarder l’écran, le vélo déclenche des vibrations dans la poignée gauche ou droite en même temps qu’il actionne le clignotant correspondant. En prime, un capteur arrière détecte si une voiture s’approche et allume automatiquement les feux de détresse du vélo pour avertir l’automobiliste.Une version destinée aux coursiers et aux livreursLa planification de trajets calcule le meilleur trajet en fonction du temps ou de la distance, ou encore selon le prix du transport en commun et de la place de parking. L’appli pourra même évaluer l’assistance électrique à donner au vélo en fonction du rythme cardiaque de l’utilisateur analysé par une montre ou un bracelet connecté. Le vélo grand public, baptisé Mod:Me, existe aussi dans une version destinée aux coursiers et aux livreurs, Mod:Pro.
+
+Actuellement au stade de l’étude, l’initiative du constructeur américain s’inscrit dans la lignée de son programme Smart Mobility, un ensemble de projets et de défis pour développeurs liés aux problématiques de la mobilité en milieu urbain. Ce programme, qui compte une vingtaine de projets, concerne aussi bien le partage de véhicules que la détection communautaire de places de stationnement libres. S’y ajoutent donc aujourd’hui les vélos.
+
+mardi 03 mars 2015 - 15H57
+
+Chez Acer, un Windows Phone à petit prix
+
+Jusqu’ici spécialisé dans les smartphones Android, le constructeur taïwanais Acer s’intéresse au système Windows Phone. Il lancera mi-avril un mobile équipé du système de Microsoft, le Liquid M220, qui se caractérise par son mini-prix, 79 euros, le même tarif que le petit Lumia 435.
+
+Si les deux modèles présentent un écran comparable de 4 pouces en 800 x 480, ils se distinguent par la quantité de mémoire vive (4 Go chez Acer, 8 Go chez Microsoft) et par la qualité des appareils photo (5 mégapixels à l’arrière et 2 mégapixels à l’avant pour le M220 contre 2 mégapixels et du VGA pour le Lumia 435).
+
+Avec ce modèle, les dirigeants d’Acer se préparent à l’arrivée de Windows 10, qui pourra être installé sur le M220, et qui pourrait relancer le système mobile de Microsoft. Â«Acer entretient une longue tradition de coopération avec Microsoft dans le domaine des PC, explique l’un d’entre eux. Il est naturel que nous poursuivions cette coopération dans le secteur des mobiles.» On notera cependant que le M220 est la réplique du Z220, un smartphone de 4 pouces équipé, lui, d’Android et qui sera vendu 89 euros.
+
+Acer renforce également son milieu de gamme avec le Liquid Jade Z, inspiré du fleuron de la marque, le Liquid Jade S, mais au tarif plus abordable de 199 euros. Doté d’un écran de 5 pouces haute résolution, d’un appareil photo de 13 mégapixels et de 8 Go de mémoire, ce smartphone 4G arbore un dos mat texturé moins salissant que le dos laqué de son grand frère. Petit détail original : le compartiment pour carte SIM peut loger, au choix, deux cartes micro SIM ou une carte micro SIM et une carte mémoire micro SD.
+
+mardi 03 mars 2015 - 15H55
+
+Huawei Watch, une des meilleures montres Android
+
+Dans les discussions sur le salon, quelques produits se détachent. Parmi eux, la montre dévoilée dimanche par Huawei. On n'attendait pas forcément le chinois à ce niveau, pour son premier essai. La Huawei Watch est en effet une des montres Android les plus réussies du moment. Cela tient pour l'essentiel à son apparence. La montre est solide, avec son très bel écran protégé par du saphir synthétique. Elle est aussi un peu moins épaisse que ce qui se fait par ailleurs, et pas trop lourde lorsqu'on la porte au poignet. Son design est plutôt réussi, avec son cadran complet et son poussoir sur le côté. Huawei mise notamment sur une clientèle féminine, là où la plupart des modèles de montres déjà commercialisés paraissent démesurées sur des poignets fins.La montre sera vendue en trois couleurs, noire, argent ou or. Le prix et la date de sortie ne sont pas encore connus, mais selon Huawei, elle sera disponible dans vingt pays d'ici à la fin de l'année. On ne connaît pas non plus l'autonomie de la batterie, mais elle risque de ne pas dépasser la journée, comme beaucoup d'autres montres du genre.
+
+mardi 03 mars 2015 - 14H29
+
+Le bon coup de Microsoft sur le Galaxy S6
+
+Microsoft s'est fait une place sur le Galaxy S6. Le nouveau smartphone vedette de Samsung contiendra trois applications Microsoft préinstallées de l'américain: le service de stockage OneDrive, l'outil de note OneNote et Skype.Ces applications arrivent sur les smartphones Galaxy alors que Microsoft et Samsung ont récemment résolu un contentieux portant sur les brevets. Il peut s'agir d'une mesure entrant dans le cadre d'un accord à l'amiable. En 2013, Microsoft a touché 1 milliard de dollars de redevances liées à l'usage par Samsung de ses technologies brevetés.Microsoft s'active pour faire diffuser ses applications sur le plus grand nombre de terminaux possible. Nous vous parlions de sa stratégie dans cet article. Il propose en particulier une version Android et iPhone de sa suite bureautique Office. Il va aussi offrir quelque 115 Go de stockage sur OneDrive aux utilisateurs de Galaxy S6 et S6 Edge.
+
+Samsung a par ailleurs fait le ménage dans les applications livrées par défaut sur ses smartphones. Beaucoup doivent désormais être téléchargées dans sa boutique, Galaxy Apps. On trouve néanmoins un dossier d'applications de Google ainsi qu'un autre dédié à Facebook, avec Instagram, Messenger et WhatsApp.
+
+mardi 03 mars 2015 - 14H10
+
+Une montre connectée pour séniors et un collier pour chiens
+
+Après avoir lancé une montre connectée pour les enfants, le fabricant chinois Haier présente une montre connectée dédiée à la surveillance à distance des seniors, la "senior safety watch". Elle est dote d'une carte SIM 2G, résiste à l'eau et dispose de cinq fonctions, dont un bouton SOS sur le côté et un GPS pour localiser la personne qui la porte. Il est possible de créer un périmètre de sécurité pour recevoir une alerte si le propriétaire de la montre en sort. La montre peut aussi servir de micro, pour que celui qui surveille la personne âgée puisse écouter ce qui se passe autour d'elle. Enfin, elle peut servir à passer et recevoir des coups de fil. Elle sera vendue 129 euros, au mois de juin.
+
+Haier s'intéresse aussi aux animaux. Il décline le principe de la montre connectée à un collier pour chien. Cela se présente sous la forme d'un pendentif connecté à accrocher au coup de l'animal. Comme il est 2G, les amoureux de leur chien pourront lui passer des coups de fil. Plus sérieusement, ce collier permet aussi de créer une zone de surveillance, de recevoir une alerte. Sauf miracle, il faut que ce soit un humain qui appuie sur le bouton pour signaler au propriétaire qu'il a trouvé son compagnon à quatre pattes.
+
+mardi 03 mars 2015 - 13H04
+
+Axelle Lemaire est en visite à Barcelone
+
+La secrétaire d'État au Numérique, Axelle Lemaire, est à Barcelone depuis hier. Elle fait une première visite du salon ce matin, et est passée notamment sur le stand de la French Tech et sur celui d'Orange. L'occasion d'assister à une petite démonstration du stick TV dont nous venons de vous parler. Axelle Lemaire va rencontrer plusieurs grands patrons de groupes high-tech, ainsi que son homologue belge, espagnol et tunisien.
+
+mardi 03 mars 2015 - 12H34
+
+Le premier smartphone Firefox d'Orange, seulement 40 dollars
+
+Orange s'est laissé séduire par Firefox OS, le système libre et ouvert de la fondation Mozilla. Il présente sur son stand le Klift, son premier smartphone fonctionnant avec le système libre et ouvert de la fondation Mozilla.Ce téléphone sera vendu dans les dix-neuf pays africains où Orange est présent, à commencer par l’Égypte, le Sénégal, la Tunisie, le Cameroun, le Botswana, Madagascar, le Mali, la Côte d’Ivoire, la Jordanie, le Niger, le Kenya, l’île Maurice et le Vanuatu. Orange n'a aucune intenteion de le distribuer ailleurs dans le monde, en particulier en France.Il s'agit d'un téléphone d'entrée de gamme, parmi les moins chers que l'on trouve actuellement dans le commerce dans ces pays. Il sera ainsi proposé autour de 40 dollars (35 euros), avec six mois prépayés d'accès à Internet (500 Mo mensuels), d'appels et de SMS. Une fois ces six mois écoulés, il faudra souscrire à une nouvelle offre.
+
+Le Klift est fabriqué par le chinois TCL, plus connu sous par la marque Alcatel One Touch. La prise en main est bonne. Pour ce prix, il ne faut cependant pas s'attendre à des caractéristiques techniques phénoménales. On trouve un capteur photo de 2 megapixels, une puce Mediatek double-cœur, une batterie de 3000 maH, et deux slots de carte SIM.Avec ce smartphone, Orange poursuit sa mission de "donner accès à Internet au plus grand nombre", explique Yves Maitre, responsable des partenariats et des objets connectés chez Orange. Un terrain sur lequel il retrouve des géants du Net comme Facebook et Google.
+
+mardi 03 mars 2015 - 12H02
+
+Le stick TV d'Orange, rival du Chromecast
+
+Orange présente sur son stand le stick TV, un équivalent du Chromecast de Google. Il s'agit d'une clé HDMI, que l'on connecte à son téléviseur pour diffuser des photos ou des vidéos. Cela permet de disposer d'une mini Livebox sur n'importe quel téléviseur. On navigue dans les menus grâce à son smartphone, qui fait office de télécommande. La qualité de l'image s'adapte en temps réel à la bande passante disponible, pour limiter les ralentissements.
+
+Orange est très fier d'être le premier opérateur télécom dans le monde à proposer ce type de produit, quand d'autres ont préféré s'allier avec Google pour distribuer le Chromecast à leurs abonnés. Amazon dispose aussi d'un petit appareil similaire. Les applications qui veulent diffuser leurs contenus sur les téléviseurs équipés du stick TV doivent obtenir son aval. Il peut ainsi, dit-il, assurer la meilleure expérience client possible.Le déploiement du stick TV est un peu particulier. Orange va commencer par le distribuer en Roumanie, où il est opérateur de téléphonie mobile, mais n'a pas d'abonnés dans le fixe. Cent clients vont le recevoir gratuitement cette semaine. Les autres pourront le commander la semaine prochaine, pour un prix proche de celui du Chromecast (35 euros). À terme, la distribution pourra être facilement étendue. Des clients d'autres opérateurs pourront aussi acheter le stick TV.
+
+mardi 03 mars 2015 - 10H26
+
+Panasonic, fait de la téléphonie… sans téléphone
+
+Panasonic va devenir un opérateur mobile virtuel (MVNO) sans commercialiser de smartphone. Le japonais va intégrer des cartes SIM 4G à ses objets connectés. Le premier a être lancé est une petite caméra de surveillance, la Nubo. Elle sera mise sur le marché dans quelques mois à 229 euros, avec la possibilité de souscrire à un abonnement, à partir de 8 euros par mois. Ce prix d'entrée comprend l'envoi de 250 alertes par moi. "Il est possible de définir une zone à surveiller et si une personne entre dans cette zone, une alerte est envoyée" précise Laurent Abadie, Président de Panasonic Europe. "Cette solution est particulièrement adaptée aux entreprises qui ne veulent pas utiliser un réseau WiFi pour un système de surveillance".A terme, d'autres produits viendront renforcer l'offre de terminaux 4G de Panasonic, mais il n'y aura pas téléphone. Même le CMA, qui permet pourtant de téléphoner, est présenté comme un appareil photo 4G, avec un capteur "digne d'un reflex".
+
+mardi 03 mars 2015 - 10H23
+
+BlackBerry transforme un Galaxy S5 en smartphone double SIM
+
+L'application Worklife de BlackBerry permet de gérer deux lignes sur un téléphone, sans avoir deux SIM. On peut recevoir des coups de fil des deux numéros sur le même terminal. BlackBerry en fait la démonstration avec un Samsung Galaxy S5 qui embarque sa solution logicielle. Lorsque l'utilisateur passe un appel à un contact professionnel, le téléphone choisit automatiquement la ligne professionnelle, pour des raisons de sécurité. Le même niveau de sécurité s'applique aux données. Le téléphone permet de gérer les factures des deux lignes, en distinguant les appels et la consommation de data de chacun des numéros de téléphone.
+
+Cette démonstration souligne aussi le virage stratégique entrepris par le canadien se transforme peu à peu en entreprise logicielle et de services, en lâchant prise dans le domaine des smartphones. BlackBerry veut continuer à capitaliser sur les spécificités qui ont fait sa force : la productivité, la communication et la sécurité.
+
+mardi 03 mars 2015 - 09H00
+
+Sony veut conserver sa division mobile
+
+Nous avons rencontré sur le salon Hiroki Totoki, qui dirige Sony Mobile depuis novembre. Interrogé sur le plan de restructuration de Sony annoncé il y a quelques jours, il nous a assuré que les rumeurs sur une cession de Sony Mobile étaient "complètement fausses".Il nous a également annoncé la nouvelle stratégie de la marque: "Notre portefeuille de produits est trop diversifié. Nous allons le recentrer. Nous allons aussi adapter le rythme de lancement de nos produits aux habitudes de consommation. Aujourd'hui, les consommateurs conservent leurs terminaux plus longtemps. Nous n'allons plus lancer un nouveau téléphone fer de lance tous les six mois."L'intégralité de l'interview, réservée aux abonnés, est disponible sur cette page.
+
+lundi 02 mars 2015 - 20H40
+
+Les six surprises des Samsung Galaxy S6 en vidéo
+
+Nous avons passé de longues minutes dans l'après-midi en compagnie des deux nouveaux Galaxy S6 de Samsung. Nos impressions favorables d'hier ont été confirmées. En voici un compte-rendu, sous forme de six bonnes ou mauvaises surprises, rassemblées dans une vidéo de trois minutes. Parmi les points retenus, le design, l'ergonomie des menus ou encore la batterie qui n'est plus amovible.
+
+lundi 02 mars 2015 - 19H21
+
+Ikea se propose de recharger, sans fil, votre smartphone
+
+Vous êtes lassé de chercher partout le câble qui permet de brancher votre téléphone sur le secteur ? Passez au meuble Ikea! Le spécialiste de l’ameublement se lance dans l’accessoire pour smartphone. Il commercialisera au printemps un bureau et une lampe qui permettent de recharger sans fil son smartphone. À condition toutefois de disposer un appareil téléphonique disposant de la fonction de chargement par induction à la norme Qi. Si c’est le cas, il suffira de le poser négligemment sur le chargeur à induction… sans se demander dans quel sens se branche la prise USB.
+
+Signe de la maturité de ce marché, Samsung a décidé d’intégrer cette fonction à ses deux nouveaux smartphones vedettes, les Galaxy S6 et S6 Edge, présentés dimanche à Barcelone (en photo). En réalité, cette technologie n’est pas nouvelle. Depuis des années déjà, Nokia la propose dans certains de ses téléphones. Et il est probable qu’elle se banalise.
+
+
+
+Panasonic a déjà présenté des appareils électroménagers qui fonctionnent à induction. C’est le cas d’un mixeur, d’un presse-citron, qui se mettent en route une fois posés sur une plaque à induction. Là encore les fils électriques qui s’emmêlent disparaissent.
+
+Et ce n’est pas tout. Certains caressent le rêve d’utiliser cette technologie pour l’automobile. Il suffirait alors de garer sa voiture - électrique cela va de soi - sur une place de parking ad hoc pour qu’elle se recharge. Le chinois Haier a de son côté présenté un téléviseur sans aucun fil, alimenté à distance, mais ne l’a jamais mis sur le marché pour des raisons de sécurité. Il est probable que ce genre d’appareil arrivera sur le marché très prochainement…
+
+lundi 02 mars 2015 - 18H08
+
+HP s’attaque au MacBook Air
+
+Un boîtier en aluminium d’une pièce, un profil fuselé qui ne dépasse pas 15,9 mm au bord le plus épais pour un poids de 1,5 kg et un clavier complet aux touches mécaniques : difficile de ne pas penser au MacBook Air quand on découvre le dernier PC portable de HP, baptisé Spectre x360. Avec quelques différences notables quand même. Il fonctionne avec Windows 8.1. Son écran de 13,1 pouces est un écran tactile au format panoramique en résolution Full HD ou Quad HD selon le modèle. Et cet écran peut pivoter entièrement pour se placer sous le clavier, d’où la référence à 360°.Quelques petits détails prouvent que HP ne s’est pas contenté d’imiter grossièrement Apple, mais a imaginé des améliorations pratiques. On trouve ainsi un pavé tactile extra-large et deux petites pattes en caoutchouc, de part et d’autre du clavier, qui empêchent les touches d’entrer en contact avec les surfaces quand on le retourne. Esthétiquement réussi, le Spectre x360 est aussi un ordinateur performant, équipé d’un processeur Intel Intel Core i5 ou i7 et d’une unité de stockage SSD (de 128, 256 ou 512 Go selon la version).Les ingénieurs de HP se sont concentrés sur l’autonomie de ce modèle. Bilan, avec une batterie plus grande, une meilleure gestion des périphériques et un procédé d’affichage moins gourmand en énergie, le Spectre x360 fonctionnerait entre 10 à 12,5 heures avant recharge selon l’usage. Qui plus est, différentes astuces d’optimisation lui permettent de se mettre en marche et de s’éteindre plus rapidement (démarrage en 7 secondes, arrêt en 4 secondes).« Les utilisateurs qui ont l’habitude d’utiliser des tablettes veulent des PC plus légers, plus fins, capables de démarrer instantanément et de tenir plus d’une journée », explique Mike Nash, vice-président des produits grand public chez HP. « Le Spectre x360 leur apportera toute satisfaction ». Reste à accepter les tarifs de la marque, entre 999 et 1599 euros.
+
+lundi 02 mars 2015 - 17H09
+
+Le PDG d'Orange rencontre Mark Zuckerberg
+
+"J'explore des nouvelles opportunités avec Mark Zuckerberg", a tweeté le PDG de l'opérateur télécom français en posant avec le fondateur de Facebook. Ce dernier doit donner une conférence à Barcelone, comme il l'avait déjà fait l'an passé.
+
+lundi 02 mars 2015 - 16H14
+
+Fairphone prépare l'avenir du smartphone équitable
+
+Contrairement à ce qui avait pu être un temps envisagé, Fairphone ne présente pas à Barcelone la seconde édition de son smartphone équitable. Le Fairphone 2 est encore en développement. Des représentants de la société néerlandaise arpentent cependant les allées du Mobile World Congress. Ils ont planifié des rendez-vous avec des fabricants de puces, des développeurs de systèmes d'exploitation et de logiciels pour préparer la nouvelle version de leur smartphone.Le Fairphone 2 devra être encore plus irréprochable que le premier. Fairphone va aller plus loin dans le traçage de chaque composant et de chaque matériau utilisé, pour être certain qu'ils ne proviennent pas de mines exploitant du minerai de sang ou d'usines faisant travailler des enfants. Ces composants devront être durables, afin de garantir la fiabilité de l'appareil. On s'attend aussi à ce que le téléphone soit un peu plus performant, par exemple pour la photographie.Fairphone veut se veut également le plus transparent possible. Il a pour cela annoncé qu'il allait changer de fournisseur de puces, adoptant les technologies de Qualcomm aux dépens de celles du Taiwanais Mediatek, dont les technologies ne sont pas assez ouvertes selon lui. Il souhaite aussi offrir le choix du système d'exploitation. Le Fairphone 2 sortira d'abord avec Android, mais devrait pouvoir être utilisé par la suite avec Firefox OS ou Ubuntu sur mobile.Ceux qui sont intéressés par l'histoire du Fairphone peuvent lire notre article publié en novembre dernier: Fairphone, le smartphone qui veut être équitable.
+
+lundi 02 mars 2015 - 15H51
+
+Les bons arguments de la Sony Xperia Z4 Tablet
+
+En dépit d’un marché plutôt morose et dominé par Apple et Samsung, Sony croit encore pouvoir se faire une place sur le secteur des tablettes. Son dernier produit, la Xperia Z4 Tablet ne pouvait pas se contenter d’être un modèle de plus. Elle est la plus fine (6,1 mm), la plus légère (389 g) et la plus résistante des tablettes de 10 pouces. Non seulement elle ne craint ni l’eau ni la poussière, mais ses connecteurs n’ont plus besoin d’être protégés par des fermetures. Ajoutez un superbe écran de 2560x1600 points qui occupe davantage de surface que sur le modèle précédent, des convertisseurs audio «Hi-Res» 24 bits avec une fonction qui améliore la qualité des enregistrements compressés, l’option «Remote Play» pour profiter des jeux vidéos PlayStation, et vous obtenez un excellent compagnon multimédia.
+
+Sony n’a pas voulu s’en tenir à ces améliorations. Inspirée par la vogue des hybrides mi-tablettes mi-PC, la société propose en option un clavier physique amovible qui transforme la Xperia Z4 Tablet en ultraportable. Une initiative inhabituelle dans l’environnement Android, moins riche que Windows en applications bureautiques, mais avec laquelle Sony espère attirer de nouveaux clients en quête d’un appareil qui sert à la fois d’objet de loisir et d’outil de travail. Equipée de 32 Go de mémoire (extensible par cartes microSD), la Xperia Z4 Tablet sera vendue en juin 559 euros (+100 euros avec clavier) et 659 euros en version 4G/LTE (+100 euros avec clavier).
+
+lundi 02 mars 2015 - 14H39
+
+Google va devenir opérateur mobile virtuel
+
+Google a bien l'intention de proposer lui-même une offre de téléphonie mobile. Sundar Pichai, le responsable des produits chez Google, l'a confirmé ce midi à Barcelone lors d'une conférence. L'offre sera disponible "dans les prochains mois" et réservée pour l'heure aux États-Unis.Sundar Pichai a comparé cette annonce à ce que fait déjà Google dans les téléphones avec sa gamme Nexus. Ces smartphones sont conçus avec un partenaire (LG, Motorola, Asus, Samsung) et servent à montrer aux autres fabricants la voie dans laquelle le développeur d'Android souhaite aller. "Nous ne faisons pas de Nexus à grande échelle, cela n'est pas notre intention. Nous en vendons très peu, comparé au reste de l'industrie. Mais nous avons de l'influence."Ainsi, Google ne souhaiterait pas non plus être opérateur de téléphonie mobile à grande échelle. Alors qu'il s'est un temps positionné pour acheter des fréquences mobiles aux États-Unis, Google passerait cette fois avec un ou plusieurs opérateurs américains pour devenir MVNO (opérateur virtuel). Des négociations seraient en cours avec Sprint et T-Mobile, écrivions-nous il y a quelques semaines.Lutter contre les coupures d'appelGoogle souhaiterait là aussi montrer ce qu'il est possible de faire en la matière, par exemple en faisant mieux cohabiter le WiFi et le réseau mobile. Autre suggestion: lorsqu'une conversation coupe accidentellement, l'opérateur devrait automatiquement pouvoir initier un nouvel appel. Sundar Pichai n'a pas livré plus de détails, mais il "s'attend" à ce que les autres opérateurs adoptent de telles fonctions par la suite.Cette position d'opérateur virtuel permet à Google de faire une entrée en douceur dans la téléphonie. Même s'il se présente ses plans avec une certaine prudence, il a de hautes ambitions dans les réseaux. Google est déjà opérateur dans le fixe, grâce à son offre de fibre optique, Google Fiber. Il s'active aussi pour connecter les offres reculées en WiFi, grâce à des ballons. Un partenariat a été passé avec le CNES français.
+
+lundi 02 mars 2015 - 14H18
+
+Sony renforce son milieu de gamme
+
+Pour rattraper son retard dans le mobile, Sony avait décidé de lancer un nouveau smartphone haut de gamme tous les six mois. À Barcelone, il baisse de rythme pour renforcer son milieu de gamme. Le Xperia Z4 ne sera pas pour tout de suite. Place à l'Xperia E4g et au Xperia M4 Aqua (en photo).
+
+Dans la catégorie des smartphones bon marché, le Xperia E4g s’attaque de front aux concurrents des petites marques, Wiko et Alcatel en tête, avec des arguments de poids. Compatible 4G, équipé d’un processeur quadri-cœur à 1,5 GHz et d’un appareil photo de 5 mégapixels, ce modèle de 4,7 pouces sera vendu 149 €. De quoi réjouir les consommateurs en quête d’un produit de marque à petit prix.
+
+En milieu de gamme, c’est le Xperia M4 Aqua qui s’ajoute à la famille des smartphones Sony. Vendu 299 euros à partir de juin prochain, il affiche de belles caractéristiques : écran HD de 5 pouces, processeur Snapdragon octo-cœur, appareil photo de 13 mégapixels à l’avant et de 5 mégapixels à l’arrière, compatibilité avec les réseaux 4G, et surtout, un boîtier étanche, atout qui pourrait à lui seul justifier l’achat de ce produit.
+
+En prime, ce modèle, qui reprend le design des Xperia Z, est extra-fin (7,3 mm) et plutôt léger (136 g). Sa mémoire de 8 Go peut être augmentée par cartes microSD et on peut même le commander en version double SIM. Que demander de plus ?
+
+lundi 02 mars 2015 - 12H04
+
+Le salon des mobiles est aussi sur Snapchat
+
+En plus de ce direct, des articles publiés sur LeFigaro.fr, nous vous proposons cette année de suivre le Congrès mondial des mobiles avec nous sur Snapchat. Comme nous l'expliquons dans cet article, nous y posterons des photos et des vidéos des produits et des coulisses du salon.Pour y accéder, il vous suffit d'ajouter le compte Â«Figarotech» sur Snapchat, manuellement ou en utilisant le flashcode à gauche. Il faut ensuite cliquer sur l'onglet en bas à droite de l'écran d'accueil de Snapchat, puis d'appuyer sur l'icône Â«Figarotech», pour recevoir en temps réel les photos et les vidéos prises sur place par nos journalistes. Ce compte nous permettra à l'avenir de couvrir les grands évènements des nouvelles technologies et de donner un aperçu des nouveautés du secteur, comme la future Apple Watch.
+
+lundi 02 mars 2015 - 11H55
+
+De la 4G à 179 euros chez Microsoft Lumia
+
+Ni trop chers ni trop dérisoires, les deux nouveaux Lumia annoncés par Microsoft viennent compléter la gamme de Windows Phone de la marque en s’adressant à un large public. Tous deux arrivent équipés de Windows 8.1 mais bénéficieront d’une mise à jour vers Windows 10 dès la sortie de cette nouvelle version, d’ici quelques mois. Ils sont aussi fournis avec une licence pour la suite bureautique Office365 valable un an. Mais ni l’un ni l’autre ne propose la recharge de batterie par induction.
+
+Le 640, vendu 179 euros nu, renouvelle le 635 avec de meilleures performances : écran de 5 pouces en 1280x720 protégé en Gorilla Glass 3, processeur Snapdragon quadricœur à 1,2 GHz, appareil photo de 8 mégapixels avec flash LED et caméra frontale de 1 mégapixels. Sans oublier la coque interchangeable, brillante, disponible en quatre coloris, bleu, orange, blanc ou noir. Equipé de 8 Go de mémoire, ce modèle accepte des cartes microSD et sera proposé en version double SIM ou simple SIM.
+
+Plus généreux, le 640 XL (249 euros) possède un écran de 5,7 pouces comme le Samsung Galaxy Note, un appareil photo de 13 mégapixels avec une optique Zeiss et une caméra frontale de 5 mégapixels. Son processeur Snapdragon quadricœur est un peu plus puissant que celui du 640 et sa connexion 4G plus rapide (150 Mbps contre 100 Mbps). Ce modèle est lui aussi équipé d’une mémoire de 8 Go extensible par carte microSD et sera également disponible en version simple ou double SIM. Enfin, ses coques interchangeables (orange, bleu, noir et blanc) sont mats.
+
+Destiné davantage aux "prosumers", c’est-à-dire aux utilisateurs qui font un usage à la fois professionnel et personnel de leur mobile, le 640 XL vise aussi les femmes, confie-t-on chez Nokia : elles seraient "moins gênées par les smartphones de grande taille" car elles le rangent dans leur sac à main, qui offre plus d’espace qu’une poche de veste.
+
+lundi 02 mars 2015 - 11H48
+
+Chez LG, une montre dorée, une autre 4G
+
+Le Congrès mondial des mobiles de Barcelone est en passe de devenir une réunion d’horlogerie. Durant la semaine, la plupart des fabricants de smartphones exposeront leurs nouveaux modèles de montres connectées. Cette année, la tendance est au classique. LG a présenté deux modèles de montre au cadran rond agrémenté d'un bouton pression, un style "indémodable", a vanté le responsable marketing de la division mobile de LG au Royaume-Uni.La première montre, la G Watch Urbane, reste assez volumineuse, dans la lignée du modèle précédent de LG, la G Watch R. Son bracelet, en cuir, peut être remplacé. Elle fonctionne avec le logiciel fourni par Google, Android Wear et sera disponible dans les prochaines semaines en argent ou en doré.
+
+LG propose aussi un second modèle compatible avec les réseaux mobiles 4G. Il s'agit de la première montre de ce genre. Comme un smartphone, elle peut être utilisée pour passer des appels, envoyer et recevoir des messages, utiliser une fonction de talkie-walkie avec ses amis, sans avoir besoin d'être reliée à Internet. La LG Watch Urbane LTE fonctionne elle sous WebOS.
+
+
+
+lundi 02 mars 2015 - 11H30
+
+HTC Vive, un casque de réalité virtuelle avec Valve
+
+HTC est connu pour nouer des partenariats ambitieux. Il a été le premier à commercialiser un smartphone Android, le T-Mobile G1. Le premier à concevoir un smartphone centré sur Facebook. Dans le même esprit, le taiwanais s'est rapproché de Valve, célèbre développeur et éditeur de jeu vidéo, pour créer un casque de réalité virtuelle, dévoilé hier.On ne sait pas encore grand-chose du Vive, et il faut donc se fier à Peter Chou, PDG de HTC. Ce casque, a-t-il dit, est le début d'une nouvelle ère. Il érige la réalité virtuelle "à un niveau jamais vu" qui va "redéfinir le genre". En le portant, on pourra assister à des concerts depuis chez soi, apprendre l'histoire en revivant des grandes batailles, faire son shopping, etc, ce qui "changera les interactions avec le monde".Le casque Vive intègre 70 capteurs et simulera une vision à 360 degrés autour de soi, avec un rafraichissement des images de 90 images par seconde. "Vous n'aurez pas le mal de mer", glisse-t-on chez HTC, allusion à peine voilée au casque Oculus Rift, racheté par Facebook. HTC proposera aussi des manettes sans-fil pour interagir avec le monde virtuel.Valve proposera une édition de ce casque pour que les développeurs commencent à y travailler dès le printemps. HTC a promis d'en livrer des premiers exemplaires dans le commerce d'ici à la fin de l'année. Le prix du casque Vive n'a pas été précisé.
+
+lundi 02 mars 2015 - 11H09
+
+Chez HTC, cap sur le luxe avec le HTC One M9
+
+
+
+HTC tenait lui aussi une conférence de presse hier, deux heures avant celle de Samsung (le taiwanais avait d'ailleurs mis gracieusement à disposition des journalistes des navettes pour les acheminer d'un rendez-vous à l'autre).L'essentiel de la conférence a été consacré au HTC One M9, le nouveau smartphone haut de gamme de la marque, dont on avait déjà pu apercevoir de nombreuses photos sur Internet. Les connaisseurs ne seront pas surpris. On retrouve le design caractéristique de HTC, agréable en main, solide, dont les bords métalliques sont d'ailleurs presque coupants.
+
+Après le M7 et le M8, le M9 est une nouvelle mise à niveau technique : dernier processeur Qualcomm Snapdragon 810, appareil photo 20 mégapixels capable de filmer des vidéos en 4K, capteur en façade pour prendre des selfies de bonne qualité, avec une ouverture f2.0… Le HTC One M9 doit contenir le meilleur de la technologie.Avec ce smartphone, HTC se positionne sur le même créneau que l'iPhone 6 et le Galaxy S6, et manie exactement les mêmes codes du luxe qu'Apple et Samsung. "Votre smatphone est un témoignage de vos goûts et de votre style", a dit Peter Chou, son inamovible PDG. Ce positionnement ne suffit pas à faire émerger HTC, dont les résultats financiers se sont certes repris, dans les ventes mondiales.Le HTC One M9 sera disponible en France le mois prochain à 749 euros, en couleur argent ou gris acier. Une version or est prévue pour mai.
+
+lundi 02 mars 2015 - 10H47
+
+Samsung Galaxy S6, la star du MWC 2015
+
+
+
+Le nouveau smartphone de Samsung est sans conteste possible la vedette de ce salon. Il a été présenté en début de soirée hier soir dans un centre de conférence de Barcelone. Au programme, un tout nouveau design en métal et en verre, un logiciel retravaillé, une batterie non amovible et quelques autres surprises.
+
+Nous avons déjà publié trois articles sur le sujet, et y reviendrons à nouveau dans la journée:• Samsung Galaxy S6 et S6 Edge : notre première prise en main• Le Galaxy S6, le réveil de Samsung dans les smartphones• En pleine succession, la dynastie Samsung cherche à rebondir
+
+lundi 02 mars 2015 - 10H42
+
+Bienvenue à Barcelone !
+
+Le Mobile World Congress a ouvert ses portes ce matin. Le grand salon mondial du mobile est l'occasion pour les grands fabricants de smartphone de présenter leurs nouveautés, que l'on retrouvera en magasin dans les mois suivants. Samsung, HTC, LG, Sony, Microsoft sont présents. Le seul absent de taille est une fois de plus Apple, qui fait bande à part, et organise une conférence de presse la semaine prochaine. Comme chaque année, Le Figaro est présent pour vous faire suivre ce rendez-vous durant trois jours, des plus importantes annonces jusqu'aux trouvailles dénichées dans les allées du salon.
